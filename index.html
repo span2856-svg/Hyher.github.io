@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Добро пожаловать на хареский сайт</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }.card {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: #00e0ff;
+  color: #003344;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+  </style>
+</head>
+<body>  <!-- Стартовый экран -->  <div class="card" id="welcome">
+    <h1>Приветствуем вас</h1>
+    <p style="text-align:center">Рады видеть вас на нашем сайте</p>
+    <button onclick="enterSite()">Зайти</button>
+  </div>  <!-- Основной сайт -->  <div class="card hidden" id="main">
+    <h2>Информация</h2><p>
+  Этот сайт создан как сбор данных при заходе на него узнают ваш API адрес ,номер телефона,ваще имя фамилия и остальные данные.
+</p>
+
+<p>
+  Здесь может быть размещена любая Информацмя о вас через  1-2 минуты ваш номер будет написан и ваше имя и фамилия всем желаем отличного дня!
+</p>
+
+<p>
+  Сайт легко дорабатывается: можно добавить ваш паспорт,права на машинк и так далее
+</p>
+
+  </div>  <script>
+    function enterSite() {
+      document.getElementById('welcome').classList.add('hidden');
+      document.getElementById('main').classList.remove('hidden');
+    }
+  </script></body>
+</html>
